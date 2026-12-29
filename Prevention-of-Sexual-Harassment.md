@@ -6,7 +6,7 @@
 
 
 ## What would you do in case you face or witness any incident or repeated incidents of such behaviour?
-If I faced it, I would clearly tell the person that their behaviour is unwelcome and ask them to stop, if I felt safe doing so. I would note the date, time, place, what happened and who saw it. If it continued or was serious, I would complain in writing to the Internal Complaints Committee (ICC). In a case of assault, I could also go to the police.
+  If I faced it, I would clearly tell the person that their behaviour is unwelcome and ask them to stop, if I felt safe doing so. I would note the date, time, place, what happened and who saw it.   If it continued or was serious, I would complain in writing to the Internal Complaints Committee (ICC). In a case of assault, I could also go to the police.
 
 ## Explainers for different scenarios enacted by actors?
 - Messages at night: A team lead sends a junior employee personal messages late at night and asks her out again and again. She saves the messages and reports him.
